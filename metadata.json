@@ -1,0 +1,6 @@
+{
+  "name": "Kasir Pintar",
+  "description": "Aplikasi Kasir POS lengkap dengan perhitungan omset, margin kotor & bersih, pencatatan pengeluaran bulanan, dan statistik barang terlaris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
